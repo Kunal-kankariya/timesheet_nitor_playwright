@@ -73,7 +73,7 @@ export class dashboardPage {
 
     async enterComment() {
         await expect(this.comment).toBeVisible({timeout:30000})
-        await this.comment.fill('Work from office');
+        await this.comment.fill('Self Learning on playwright automation best practices and framework design');
     }   
 
     async clickSaveButton() {

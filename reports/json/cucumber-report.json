@@ -1,0 +1,136 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "dashboard-test;user-applied-timesheet",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "user applied timesheet",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1950944800
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user navigate the timesheet portal",
+            "match": {
+              "location": "tests\\step-definitions\\login\\login.steps.ts:14"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 194046699
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enter username",
+            "match": {
+              "location": "tests\\step-definitions\\login\\login.steps.ts:31"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 46435900
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user enter password",
+            "match": {
+              "location": "tests\\step-definitions\\login\\login.steps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 227992100
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click on login button",
+            "match": {
+              "location": "tests\\step-definitions\\login\\login.steps.ts:39"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1471429700
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user can see successfully logged in to dashboard",
+            "match": {
+              "location": "tests\\step-definitions\\login\\login.steps.ts:43"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5167940900
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click current assigned timesheet",
+            "match": {
+              "location": "tests\\step-definitions\\dashboard\\dashboard.steps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 47107299
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "if timesheet is not submitted then user submit the timesheet or skip the timesheet submission",
+            "match": {
+              "location": "tests\\step-definitions\\dashboard\\dashboard.steps.ts:26"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 18561100
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "used verifies the today date time sheet is displayed or not",
+            "match": {
+              "location": "tests\\step-definitions\\dashboard\\dashboard.steps.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 516036700
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "dashboard-test",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Dashboard test",
+    "tags": [],
+    "uri": "tests\\features\\dashboard\\dashboard.feature"
+  }
+]

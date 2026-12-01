@@ -13,7 +13,11 @@ let loginPageObject: loginPage;
 
 Given('user navigate the timesheet portal', async function () {
 
-    const browserInstance = await chromium.launch({ headless: false });
+   const browserInstance = await chromium.launch({
+    headless: process.env.HEADLESS
+        ? process.env.HEADLESS === 'true'
+        : !!process.env.CI
+});
     setBrowser(browserInstance);
 
     const pageInstance = await browserInstance.newPage();

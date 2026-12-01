@@ -3,7 +3,13 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  
+"scripts": {
+  "test": "cucumber-js --config cucumber.config.js",
+  "test:smoke": "cucumber-js --config cucumber.config.js --profile smoke",
+  "test:regression": "cucumber-js --config cucumber.config.js --profile regression",
+  "test:critical": "cucumber-js --config cucumber.config.js --profile critical"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",

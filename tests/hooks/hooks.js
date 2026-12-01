@@ -8,6 +8,7 @@ After(async function (scenario) {
         if (scenario.result?.status === Status.FAILED && testContext.page) {
 
             const screenshot = await testContext.page.screenshot({
+                path: `screenshots/failure-${Date.now()}.png`,
                 fullPage: true
             });
 

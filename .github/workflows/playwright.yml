@@ -14,6 +14,8 @@ jobs:
   test:
     timeout-minutes: 60
     runs-on: ubuntu-latest
+    environment: BASE_URL
+
 
     steps:
       - name: Checkout code

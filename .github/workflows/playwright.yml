@@ -60,22 +60,26 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
+      
       - name: Test Summary
         if: always()
         run: |
           echo "## Test Execution Summary" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
+
           if [ -f "reports/json/cucumber-report.json" ]; then
-            echo "✅ Tests completed" >> $GITHUB_STEP_SUMMARY
+            echo "✅ Test execution completed" >> $GITHUB_STEP_SUMMARY
             echo "📊 Reports generated in artifacts" >> $GITHUB_STEP_SUMMARY
-            echo "⚡ **Parallel Execution:** 4 workers" >> $GITHUB_STEP_SUMMARY
+            echo "⚡ Execution Mode: Sequential (Single Test)" >> $GITHUB_STEP_SUMMARY
           else
             echo "⚠️ No test results found" >> $GITHUB_STEP_SUMMARY
           fi
+
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "### Artifacts Available:" >> $GITHUB_STEP_SUMMARY
           echo "- 📸 Screenshots (on failures)" >> $GITHUB_STEP_SUMMARY
           echo "- 📊 Test Reports (HTML & JSON)" >> $GITHUB_STEP_SUMMARY
+
 
   # Send Email Report
   send-email:
